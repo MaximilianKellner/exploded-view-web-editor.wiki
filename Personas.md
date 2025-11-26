@@ -49,3 +49,4 @@ Sarah möchte komplexe technische Produkte für Kunden visuell erklären. Sie be
 Motivation:
 Keiko möchte ihre 3D-Assets nicht nur als Bilder, sondern interaktiv zeigen. Sie sucht ein leichtes, Web-basiertes Tool, das das Erstellen von Exploded Views ermöglicht, ohne dass sie sich tief in WebGL oder Frameworks einarbeiten muss. Sie will ihre Arbeiten modern präsentieren und ihren Kunden spannende Webseiten bieten.
 
+Bildrechte: Erstellung mit Gemini 3 Pro/Nano Banana Pro 
