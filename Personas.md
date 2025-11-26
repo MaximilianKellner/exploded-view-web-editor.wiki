@@ -1,4 +1,4 @@
-Tarek Aydin
+## 1. Tarek Aydin
 
 * Alter: 22
 * Geschlecht: Männlich
@@ -10,9 +10,9 @@ Motivation:
 Tarek möchte auf seiner Webseite die 3D-Modelle aus seinem Spiel präsentieren. Er sucht ein Tool, mit dem er seine Modelle hochladen und animieren kann, sodass Besucher seiner Seite interaktiv sehen, wie die Modelle aufgebaut sind. Er will die Animationen idealerweise für die verschiedenen Autos aus seinem Spiel wiederverwenden können und so mit einer Konfiguration alle Autos animieren können.
 
 
-***
 
-2. Daniel Neumann
+
+## 2. Daniel Neumann
 
 * Alter: 25
 * Geschlecht: Männlich
@@ -23,8 +23,8 @@ Tarek möchte auf seiner Webseite die 3D-Modelle aus seinem Spiel präsentieren.
 Motivation:
 Daniel möchte ein 3D-Element in eine bestehende Webseite integrieren, hat aber keinerlei 3D-Erfahrung. Er sucht ein Tool, das ihm erlaubt eine bestehende 3D-Datei, ohne komplizierte Tools wie Blender, als Exploded-View zu animieren. Das soll möglichst schnell, einfach und ohne viel Einarbeitung klappen.
 
-***
-3. Sarah Hoffmann
+
+## 3. Sarah Hoffmann
 
 
 * Alter: 31
@@ -36,9 +36,9 @@ Daniel möchte ein 3D-Element in eine bestehende Webseite integrieren, hat aber 
 Motivation:
 Sarah möchte komplexe technische Produkte für Kunden visuell erklären. Sie benötigt ein Werkzeug, mit dem sie ohne Entwickler-Support 3D-Explosionsdarstellungen konfigurieren und exportieren kann, damit Entwickler diese 1:1 einbinden können. Dies soll konsistent, nachvollziehbar und ohne manuelle Änderungen im Code möglich sein.
 
-***
 
-4. Keiko Nishimura
+
+## 4. Keiko Nishimura
 
 * Alter: 29
 * Geschlecht: Weiblich
