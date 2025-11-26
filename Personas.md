@@ -1,0 +1,51 @@
+Tarek Aydin
+
+* Alter: 22
+* Geschlecht: Männlich
+* Job Titel: Game Developer
+* Ausbildung: Selbststudium + GameDev-Kurse
+* Interessen: Unity, Blender, Game Assets, Portfolio-Building
+
+Motivation:
+Tarek möchte auf seiner Webseite die 3D-Modelle aus seinem Spiel präsentieren. Er sucht ein Tool, mit dem er seine Modelle hochladen und animieren kann, sodass Besucher seiner Seite interaktiv sehen, wie die Modelle aufgebaut sind. Er will die Animationen idealerweise für die verschiedenen Autos aus seinem Spiel wiederverwenden können und so mit einer Konfiguration alle Autos animieren können.
+
+
+***
+
+2. Daniel Neumann
+
+* Alter: 25
+* Geschlecht: Männlich
+* Job Titel: Junior Webentwickler
+* Ausbildung: Fachinformatiker für Anwendungsentwicklung
+* Interessen: JavaScript, kleine Webprojekte, UI-Experimente, Gaming
+
+Motivation:
+Daniel möchte ein 3D-Element in eine bestehende Webseite integrieren, hat aber keinerlei 3D-Erfahrung. Er sucht ein Tool, das ihm erlaubt eine bestehende 3D-Datei, ohne komplizierte Tools wie Blender, als Exploded-View zu animieren. Das soll möglichst schnell, einfach und ohne viel Einarbeitung klappen.
+
+***
+3. Sarah Hoffmann
+
+
+* Alter: 31
+* Geschlecht: Weiblich
+* Job Titel: UX/UI Designerin mit technischem Fokus
+* Ausbildung: Bachelor in Interaction Design
+* Interessen: Prototyping, Animationen, Design Systems, Web-Interaktivität
+
+Motivation:
+Sarah möchte komplexe technische Produkte für Kunden visuell erklären. Sie benötigt ein Werkzeug, mit dem sie ohne Entwickler-Support 3D-Explosionsdarstellungen konfigurieren und exportieren kann, damit Entwickler diese 1:1 einbinden können. Dies soll konsistent, nachvollziehbar und ohne manuelle Änderungen im Code möglich sein.
+
+***
+
+4. Keiko Nishimura
+
+* Alter: 29
+* Geschlecht: Weiblich
+* Job Titel: Technical Artist (Freelancer)
+* Ausbildung: 3D Art & Animation (Fachschule)
+* Interessen: Asset-Design, Stilentwicklung, Web-Interaktivität, Experimente mit 3D
+
+Motivation:
+Keiko möchte ihre 3D-Assets nicht nur als Bilder, sondern interaktiv zeigen. Sie sucht ein leichtes, Web-basiertes Tool, das das Erstellen von Exploded Views ermöglicht, ohne dass sie sich tief in WebGL oder Frameworks einarbeiten muss. Sie will ihre Arbeiten modern präsentieren und ihren Kunden spannende Webseiten bieten.
+
