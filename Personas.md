@@ -1,4 +1,5 @@
 ## 1. Tarek Aydin
+<img height="400" alt="Gemini_Generated_Image_vxkhzvvxkhzvvxkh" src="https://github.com/user-attachments/assets/a83bca70-3fc1-4891-a01d-313e6028e153" />
 
 * Alter: 22
 * Geschlecht: Männlich
@@ -13,6 +14,7 @@ Tarek möchte auf seiner Webseite die 3D-Modelle aus seinem Spiel präsentieren.
 
 
 ## 2. Daniel Neumann
+<img height="400" alt="Gemini_Generated_Image_35nvwh35nvwh35nv" src="https://github.com/user-attachments/assets/008775df-7952-4c44-9d15-a2444781637f" />
 
 * Alter: 25
 * Geschlecht: Männlich
