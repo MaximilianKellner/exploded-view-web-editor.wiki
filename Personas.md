@@ -1,5 +1,5 @@
 ## 1. Tarek Aydin
-<img height="400" alt="Gemini_Generated_Image_vxkhzvvxkhzvvxkh" src="https://github.com/user-attachments/assets/a83bca70-3fc1-4891-a01d-313e6028e153" />
+<img height="400" alt="Tarek Aydin" src="https://github.com/user-attachments/assets/a83bca70-3fc1-4891-a01d-313e6028e153" />
 
 * Alter: 22
 * Geschlecht: Männlich
@@ -14,7 +14,7 @@ Tarek möchte auf seiner Webseite die 3D-Modelle aus seinem Spiel präsentieren.
 
 
 ## 2. Daniel Neumann
-<img height="400" alt="Gemini_Generated_Image_35nvwh35nvwh35nv" src="https://github.com/user-attachments/assets/008775df-7952-4c44-9d15-a2444781637f" />
+<img height="400" alt="Daniel Neumann" src="https://github.com/user-attachments/assets/008775df-7952-4c44-9d15-a2444781637f" />
 
 * Alter: 25
 * Geschlecht: Männlich
@@ -27,6 +27,7 @@ Daniel möchte ein 3D-Element in eine bestehende Webseite integrieren, hat aber 
 
 
 ## 3. Sarah Hoffmann
+<img height="400" alt="Sarah Hoffmann" src="https://github.com/user-attachments/assets/e0a691a4-98bf-4b25-a9aa-1dcd2ee7df22" />
 
 
 * Alter: 31
@@ -41,6 +42,7 @@ Sarah möchte komplexe technische Produkte für Kunden visuell erklären. Sie be
 
 
 ## 4. Keiko Nishimura
+<img height="400" alt="Keiko Nishimura" src="https://github.com/user-attachments/assets/520c32c6-0f73-4a63-90e3-90dbaf995a2f" />
 
 * Alter: 29
 * Geschlecht: Weiblich
