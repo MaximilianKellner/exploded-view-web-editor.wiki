@@ -5,4 +5,4 @@ Dieses Wiki dokumentiert und erklärt die Inhalte meiner Bachelorarbeit, welche 
 * Entwickler: [Maximilian Kellner](https://github.com/MaximilianKellner) 
 * Prüfer: [Prof. Christian Noss](https://www.th-koeln.de/personen/christian.noss/)
 * Zweitprüfer: [Prof. Dr. Hoai Viet Nguyen](https://www.th-koeln.de/personen/viet.nguyen/)
-* Projektseite: [Projektseite](https://www.medieninformatik.th-koeln.de/study/bachelor/moduls/ba_praxisprojekt/)
+* Projektseite: [Projektseite](https://www.medieninformatik.th-koeln.de/study/bachelor-4.0/moduls/ba_bachelorarbeit/)
