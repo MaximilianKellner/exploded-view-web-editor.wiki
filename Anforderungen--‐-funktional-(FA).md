@@ -1,5 +1,3 @@
-# Funktionale Anforderungen
-
 ## 1. Import & Szenenaufbau
 
 ### FA1.1 – GLB-Import
