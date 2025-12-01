@@ -1,22 +1,62 @@
-## Funktionale Anforderungen
+# Funktionale Anforderungen
 
-### Das System soll `<Funktion>` `<Objekt>` `<Zweck/Ergebnis>`
+## 1. Import & Szenenaufbau
 
-***
+### FA1 – GLB-Import
+Das System muss den Import von GLB-Dateien ermöglichen, damit Modelle samt Texturen und Animationen geladen werden können.
 
-Das System sollte den Import von GLB-Dateien ermöglichen, um Modelle mit Animationen und Texturen laden zu können.
+---
 
-Das System muss einzelne Objekte selektierbar machen, damit der Nutzer diese Komponenten einzeln animieren kann.
+## 2. Objektverwaltung
 
-Das System muss die Exploded-View-Animation standartisiert exportieren können, damit Konfigurationen übergeben, ausgetauscht und übertragen werden können.
+### FA2 – Selektierbare Komponenten
+Das System muss alle Einzelobjekte selektierbar machen, damit Nutzer Komponenten gezielt animieren können.
 
-Das System sollte die Exploded-View-Animation als JSON-Datei exportieren können, damit diese für das NPM-Paket verwendet und ausgetauscht werden kann.
+### FA3 – Komponentenliste
+Das System sollte alle animierbaren Komponenten übersichtlich in einer Liste darstellen, damit Nutzer Komponenten schnell finden.
 
-Das System muss die Endposition einer Komponente verständlich visualisieren, damit der Nutzer die aktuelle Animationskonfiguration versteht.
+---
 
-Das System sollte eine intuitive Möglichkeit bieten, um Komponenten im 3D-Raum zu platzieren.
+## 3. 3D-Interaktion
 
-Das System sollte eine übersichtliche Auflistung aller Komponenten, welche animiert werden können darstellen, damit der Nutzer schnell die gewünschte Komponente findet.
+### FA4 – Objekt transformieren
+Das System sollte eine Möglichkeit bieten, Komponenten im 3D-Raum zu positionieren.
 
-Das System sollte den zeitlichen Verlauf der Animation verständlich visualisiren, sodass verschiedene Animationsintervalle verständlich und übersichtlich verwaltet werden können.
+### FA5 – Endposition visualisieren
+Das System muss die Endposition eines Objekts verständlich visualisieren, damit die Animation nachvollziehbar wird.
 
+---
+
+## 4. Animation & Timeline
+
+### FA6 – Zeitlicher Verlauf
+Das System sollte eine Timeline bereitstellen, die den zeitlichen Verlauf der Animation darstellt, sodass Animationsintervalle verwaltet werden können.
+
+### FA7 – Animation abspielen
+Das System sollte das Abspielen der kompletten Animation ermöglichen, damit Nutzer ihre Konfiguration testen können.
+
+### FA8 – Einstellungen für Animation
+Das System sollte Einstellungen wie Dauer, Easing und Sequenzierung anbieten, damit Animationen flexibel angepasst werden können.
+
+---
+
+## 5. Export
+
+### FA9 – Standardisierter Export
+Das System muss die Exploded-View-Animation standardisiert exportieren können, damit Konfigurationen ausgetauscht werden können.
+
+### FA10 – JSON-Export
+Das System sollte die Konfiguration als JSON-Datei exportieren, damit diese im vorhandenen NPM-Paket verwendet werden kann.
+
+---
+
+## 6. UI/UX & Systemfeedback
+
+### FA11 – Anpassbare Hintergrundfarbe
+Das System sollte eine anpassbare Hintergrundfarbe bieten, um Kontrastprobleme mit hellen oder dunklen 3D-Modellen zu vermeiden.
+
+### FA12 – Onboarding & Einstellungen
+Das System sollte ein Onboarding oder Einstellungsmenü anbieten, das wichtige Parameter und Funktionen erklärt.
+
+### FA13 – Systemstatus & Fehleranzeigen
+Das System sollte den Nutzer über Systemstatus, Ladeprozesse und Fehler informieren, damit Probleme verständlich kommuniziert werden.
