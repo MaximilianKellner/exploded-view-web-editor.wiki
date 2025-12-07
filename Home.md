@@ -1,4 +1,4 @@
-# Willkommen im Wiki vom Praxisprojekt 2025 - Exploded Views im Web
+## Willkommen im Wiki vom Bachelor 2025 - Exploded Views im Web - Webeditor
 Dieses Wiki dokumentiert und erklärt die Inhalte meiner Bachelorarbeit, welche im Rahmen des Medieninformatik Bachelors an der TH Köln entstanden ist.
 
 ## Kontakt
