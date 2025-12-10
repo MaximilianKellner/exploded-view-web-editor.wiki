@@ -8,6 +8,9 @@ _klar, lesbar, anfängerfreundlich, professionell, einfach, intuitiv, konsistent
 **Feedback:** Transparenz des Systemzustands, Vorauschau.
 
 ## Designprozess
+
+> Aktueller Zwischenstand mit allen Details auf dem [Figma Board](https://www.figma.com/design/fngrAbHoOEJdR6A51TaMCG/Bachelor?node-id=24-763&t=gcn94uPBPDBGdqIc-1)
+
 Sketch 1
 
 <img width="800" alt="Frame 1" src="https://github.com/user-attachments/assets/ac4feee9-ccb5-4f54-ae66-c34a0c3c0494" />
