@@ -7,6 +7,11 @@ _klar, lesbar, anfängerfreundlich, professionell, einfach, intuitiv, konsistent
 
 **Feedback:** Transparenz des Systemzustands, Vorauschau.
 
+## Farben
+
+<img width="450" height="471" alt="colors" src="https://github.com/user-attachments/assets/746498f4-b1cb-4e78-a8fe-88cfed5f8b03" />
+
+
 ## Designprozess - Editor
 
 > Aktueller Zwischenstand mit allen Details auf dem [Figma Board](https://www.figma.com/design/fngrAbHoOEJdR6A51TaMCG/Bachelor?node-id=24-763&t=gcn94uPBPDBGdqIc-1)
