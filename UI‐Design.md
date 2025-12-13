@@ -7,9 +7,14 @@ _klar, lesbar, anfängerfreundlich, professionell, einfach, intuitiv, konsistent
 
 **Feedback:** Transparenz des Systemzustands, Vorauschau.
 
-## Designprozess
+## Designprozess - Editor
 
 > Aktueller Zwischenstand mit allen Details auf dem [Figma Board](https://www.figma.com/design/fngrAbHoOEJdR6A51TaMCG/Bachelor?node-id=24-763&t=gcn94uPBPDBGdqIc-1)
+
+Mocup 2
+
+<img width="800" alt="Mocup-2" src="https://github.com/user-attachments/assets/96c81d96-2b15-4884-bb1b-c41598b071a0" />
+
 
 Mocup 1
 
@@ -19,3 +24,32 @@ Mocup 1
 Sketch 1
 
 <img width="800" alt="Frame 1" src="https://github.com/user-attachments/assets/ac4feee9-ccb5-4f54-ae66-c34a0c3c0494" />
+
+## Designprozess - Entry-Point
+
+
+Mocup 4 - Upload
+
+<img  width="800" alt="Entry-Point-upload-Mocup-4" src="https://github.com/user-attachments/assets/139a83f8-d430-42a2-b2de-067b41d046ac" />
+
+
+Mocup 4
+
+<img  width="800" alt="Entry-Point-Mocup-4" src="https://github.com/user-attachments/assets/ab410887-ab5f-4116-bd13-1886f4df7dc2" />
+
+Mocup 3
+
+<img width="800" alt="Entry-Point-Mocup-3" src="https://github.com/user-attachments/assets/88f45ee2-1ce0-4554-bc46-0c08cb545fee" />
+
+Mocup 2
+
+<img  width="800" alt="Entry-Point-Mocup-2" src="https://github.com/user-attachments/assets/406e4f99-ae2a-47b9-99a4-ff2f932836ac" />
+
+Mocup 1
+
+<img  width="800" alt="Entry-Point-Mocup-1" src="https://github.com/user-attachments/assets/8ae0419e-1fce-47c0-9e1b-97a879fc0e02" />
+
+Sketch 1
+
+<img width="800"  alt="Frame 2" src="https://github.com/user-attachments/assets/a4f3b06e-67cf-4181-a1d9-46db6aba0fde" />
+
