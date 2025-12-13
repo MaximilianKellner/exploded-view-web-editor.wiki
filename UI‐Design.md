@@ -16,14 +16,14 @@ _klar, lesbar, anfängerfreundlich, professionell, einfach, intuitiv, konsistent
 
 > Aktueller Zwischenstand mit allen Details auf dem [Figma Board](https://www.figma.com/design/fngrAbHoOEJdR6A51TaMCG/Bachelor?node-id=24-763&t=gcn94uPBPDBGdqIc-1)
 
-Mocup 2
+Mockup 2
 
-<img width="800" alt="Mocup-2" src="https://github.com/user-attachments/assets/96c81d96-2b15-4884-bb1b-c41598b071a0" />
+<img width="800" alt="Mockup-2" src="https://github.com/user-attachments/assets/96c81d96-2b15-4884-bb1b-c41598b071a0" />
 
 
-Mocup 1
+Mockup 1
 
-<img width="800" alt="Mocup-1" src="https://github.com/user-attachments/assets/3bec49b4-6dd6-4695-871d-e7fb0f664a47" />
+<img width="800" alt="Mockup-1" src="https://github.com/user-attachments/assets/3bec49b4-6dd6-4695-871d-e7fb0f664a47" />
 
 
 Sketch 1
@@ -33,26 +33,26 @@ Sketch 1
 ## Designprozess - Entry-Point
 
 
-Mocup 4 - Upload
+Mockup 4 - Upload
 
-<img  width="800" alt="Entry-Point-upload-Mocup-4" src="https://github.com/user-attachments/assets/139a83f8-d430-42a2-b2de-067b41d046ac" />
+<img  width="800" alt="Entry-Point-upload-Mockup-4" src="https://github.com/user-attachments/assets/139a83f8-d430-42a2-b2de-067b41d046ac" />
 
 
-Mocup 4
+Mockup 4
 
-<img  width="800" alt="Entry-Point-Mocup-4" src="https://github.com/user-attachments/assets/ab410887-ab5f-4116-bd13-1886f4df7dc2" />
+<img  width="800" alt="Entry-Point-Mockup-4" src="https://github.com/user-attachments/assets/ab410887-ab5f-4116-bd13-1886f4df7dc2" />
 
-Mocup 3
+Mockup 3
 
-<img width="800" alt="Entry-Point-Mocup-3" src="https://github.com/user-attachments/assets/88f45ee2-1ce0-4554-bc46-0c08cb545fee" />
+<img width="800" alt="Entry-Point-Mockup-3" src="https://github.com/user-attachments/assets/88f45ee2-1ce0-4554-bc46-0c08cb545fee" />
 
-Mocup 2
+Mockup 2
 
-<img  width="800" alt="Entry-Point-Mocup-2" src="https://github.com/user-attachments/assets/406e4f99-ae2a-47b9-99a4-ff2f932836ac" />
+<img  width="800" alt="Entry-Point-Mockup-2" src="https://github.com/user-attachments/assets/406e4f99-ae2a-47b9-99a4-ff2f932836ac" />
 
-Mocup 1
+Mockup 1
 
-<img  width="800" alt="Entry-Point-Mocup-1" src="https://github.com/user-attachments/assets/8ae0419e-1fce-47c0-9e1b-97a879fc0e02" />
+<img  width="800" alt="Entry-Point-Mockup-1" src="https://github.com/user-attachments/assets/8ae0419e-1fce-47c0-9e1b-97a879fc0e02" />
 
 Sketch 1
 
