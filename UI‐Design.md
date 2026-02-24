@@ -16,6 +16,10 @@ _klar, lesbar, anfängerfreundlich, professionell, einfach, intuitiv, konsistent
 
 > Aktueller Zwischenstand mit allen Details auf dem [Figma Board](https://www.figma.com/design/fngrAbHoOEJdR6A51TaMCG/Bachelor?node-id=24-763&t=gcn94uPBPDBGdqIc-1)
 
+UI-Deployed
+
+<img width="800" alt="editor-page-deployed" src="https://github.com/user-attachments/assets/90100f67-f392-4aff-a1c6-149d24509ab4" />
+
 Mockup 2
 
 <img width="800" alt="Mockup-2" src="https://github.com/user-attachments/assets/96c81d96-2b15-4884-bb1b-c41598b071a0" />
@@ -32,6 +36,9 @@ Sketch 1
 
 ## Designprozess - Entry-Point
 
+UI-Deployed
+
+<img width="800" alt="onboarding" src="https://github.com/user-attachments/assets/6a8902b1-aa51-46a3-82db-520dfe682e70" />
 
 Mockup 4 - Upload
 
